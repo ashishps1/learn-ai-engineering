@@ -162,6 +162,7 @@ A comprehensive collection of free resources to learn everything about AI/ML, LL
 ## Other Resources
 - [Papers with Code](https://paperswithcode.com/)
 - [Kaggle Competitions](https://www.kaggle.com/competitions)
+- [BotsTest](https://botstest.com/) - Find embodied AI models, datasets, and benchmarks when exploring machine learning for physical robots.
 
 ## Must-Read AI Papers
 - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762)
