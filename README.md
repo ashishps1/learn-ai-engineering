@@ -1,4 +1,4 @@
-# Learn AI Engineering
+# [Learn AI Engineering](https://algomaster.io/learn/ai-engineering/)
 
 A comprehensive collection of free resources to learn everything about AI/ML, LLMs and Agents.
 
