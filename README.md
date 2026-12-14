@@ -93,6 +93,7 @@ A comprehensive collection of free resources to learn everything about AI/ML, LL
 - [Ollama](https://ollama.com/)
 - [Instructor](https://python.useinstructor.com/)
 - [Outlines](https://github.com/dottxt-ai/outlines)
+- [Heym](https://github.com/heymrun/heym)
 
 ### LLM Based IDEs
 - [Cursor](https://www.cursor.com/)
