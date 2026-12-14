@@ -2,6 +2,11 @@
 
 A comprehensive collection of free resources to learn everything about AI/ML, LLMs and Agents.
 
+## Introduction to AI Engineering
+- [What is AI Engineering](https://algomaster.io/learn/ai-engineering/what-is-ai-engineering)
+- [The Three Layers of the AI Stack](https://algomaster.io/learn/ai-engineering/the-three-layers-of-the-ai-stack)
+- [The Modern AI Landscape](https://algomaster.io/learn/ai-engineering/the-ai-landscape)
+
 ## Mathematical Foundations
 - [Mathematics Roadmap for Machine Learning](https://thepalindrome.org/p/the-roadmap-of-mathematics-for-machine-learning)
 - [Essence of Linear Algebra - 3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
