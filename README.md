@@ -166,6 +166,7 @@ A comprehensive collection of free resources to learn everything about AI/ML, LL
 
 ## Other Resources
 - [Papers with Code](https://paperswithcode.com/)
+- [AI Paper Notes (English Edition)](https://github.com/zhaoyang97/Paper-Notes-en) - Structured notes on AI conference papers, organized by venue and topic for follow-up reading.
 - [Kaggle Competitions](https://www.kaggle.com/competitions)
 
 ## Must-Read AI Papers
